@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitRepos\\Bolid-F1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{770DFF7D-A962-9563-DC6F-4DDFAAA3C63C}|Assembly-CSharp.csproj|d:\\gitrepos\\bolid-f1\\assets\\scripts\\kartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{770DFF7D-A962-9563-DC6F-4DDFAAA3C63C}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\kartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{770DFF7D-A962-9563-DC6F-4DDFAAA3C63C}|Assembly-CSharp.csproj|d:\\gitrepos\\bolid-f1\\assets\\scripts\\karttelemetry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{770DFF7D-A962-9563-DC6F-4DDFAAA3C63C}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\karttelemetry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{770DFF7D-A962-9563-DC6F-4DDFAAA3C63C}|Assembly-CSharp.csproj|d:\\gitrepos\\bolid-f1\\assets\\scripts\\kartengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{770DFF7D-A962-9563-DC6F-4DDFAAA3C63C}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\kartengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KartController.cs",
+              "DocumentMoniker": "D:\\GitRepos\\Bolid-F1\\Assets\\Scripts\\KartController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\KartController.cs",
+              "ToolTip": "D:\\GitRepos\\Bolid-F1\\Assets\\Scripts\\KartController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\KartController.cs",
+              "ViewState": "AQIAADcAAAAAAAAAAAAowE4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T16:39:46.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KartTelemetry.cs",
+              "DocumentMoniker": "D:\\GitRepos\\Bolid-F1\\Assets\\Scripts\\KartTelemetry.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\KartTelemetry.cs",
+              "ToolTip": "D:\\GitRepos\\Bolid-F1\\Assets\\Scripts\\KartTelemetry.cs",
+              "RelativeToolTip": "Assets\\Scripts\\KartTelemetry.cs",
+              "ViewState": "AQIAAF0AAAAAAAAAAAAuwGQAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T16:33:06.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KartEngine.cs",
+              "DocumentMoniker": "D:\\GitRepos\\Bolid-F1\\Assets\\Scripts\\KartEngine.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\KartEngine.cs",
+              "ToolTip": "D:\\GitRepos\\Bolid-F1\\Assets\\Scripts\\KartEngine.cs",
+              "RelativeToolTip": "Assets\\Scripts\\KartEngine.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T16:32:53.859Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
